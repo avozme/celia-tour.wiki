@@ -13,4 +13,4 @@ Pasos para implementar la funcionalidad de ordenación de elementos por Drag & D
 > Por ejemplo, en el celia-tour se implementaría así: 
 
 
-`<div class="sortable">Aquí, todo el código html que sea todo lo que es arrastrable</div>`
+`<div class="sortable">Aquí, todo el código html que representa todo lo que es arrastrable</div>`
