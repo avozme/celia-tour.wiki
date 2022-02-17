@@ -14,3 +14,6 @@ Pasos para implementar la funcionalidad de ordenación de elementos por Drag & D
 
 
 `<div class="sortable">Aquí, todo el código html que representa todo lo que es arrastrable</div>`
+
+
+[TO-DO]
