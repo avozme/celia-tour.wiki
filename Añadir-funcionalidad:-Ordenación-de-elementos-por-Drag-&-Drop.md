@@ -8,3 +8,9 @@ Pasos para implementar la funcionalidad de ordenación de elementos por Drag & D
 1. Para ordenar vamos a usar el método sortable() de jQuery por lo que tienes que comprobar que se esté cargando jQuery (mira la versión de jQuery que use el proyecto y carga esa para evitar problemas)
 1. Una vez que está cargado jQuery, hay que cargar también [jquery-ui](https://jqueryui.com/) para que funcione sortable().
 
+> sortable() lo que hace es, permitir el Drag & Drop de elementos, pero solo lo hace visualmente. Mira el ejemplo de la documentación oficial de jquery-ui para entenderlo [ejemplo en la doc oficial](https://jqueryui.com/sortable/)
+
+> Por ejemplo, en el celia-tour se implementaría así: 
+
+
+`<div class="sortable">Aquí, todo el código html que sea todo lo que es arrastrable</div>`
