@@ -1,0 +1,3 @@
+# Añadir Drag & Drop en otras secciones de la aplicación:
+Pasos para implementar la funcionalidad de ordenación de elementos por Drag & Drop en otras secciones de la aplicación:
+1. Paso 1 ...
