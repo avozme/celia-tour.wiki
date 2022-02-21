@@ -15,5 +15,8 @@ Pasos para implementar la funcionalidad de ordenación de elementos por Drag & D
 
 `<div class="sortable">Aquí, todo el código html que representa todo lo que es arrastrable</div>`
 
+4. Hay que obtener los ids de los elementos por JavaScript (puedes usar jQuery). Deber de estar puros (1,8,2), solo el número y la coma.
+
+> Los ids de los elementos se guardan el atributo id de HTML de cada elemento.
 
 [TO-DO]
