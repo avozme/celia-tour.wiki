@@ -24,6 +24,6 @@ Pasos para implementar la funcionalidad de ordenación de elementos por Drag & D
 
 > Nota: Para pasar los ids del input oculto a la BD tienes que haber creado la ruta en el enrrutador (web.php) y en el controlador correspondiente el método que almacena por Ajax los ids en la base de datos.
 
-> Revisa la ordenación por Drag & Drop en zonas y en escenas de las visitas guiadas
+> Revisa la ordenación por Drag & Drop en zonas, en escenas de las visitas guiadas y en puntos destacados
 
 
