@@ -19,4 +19,11 @@ Pasos para implementar la funcionalidad de ordenación de elementos por Drag & D
 
 > Los ids de los elementos se guardan el atributo id de HTML de cada elemento.
 
-[TO-DO]
+5. Para guardar estos ids, lo haremos en un formulario oculto con un input de texto, también oculto.
+6. Estos ids se envían por Ajax a la BD.
+
+> Nota: Para pasar los ids del input oculto a la BD tienes que haber creado la ruta en el enrrutador (web.php) y en el controlador correspondiente el método que almacena por Ajax los ids en la base de datos.
+
+> Revisa la ordenación por Drag & Drop en zonas y en escenas de las visitas guiadas
+
+
