@@ -29,7 +29,7 @@ Sigue los siguientes pasos:
 4. Ahora tendrás que hacer la llamada de una función JavaScript, que en este caso, está en (resources\views\backend\zone\edit.blade.php), que aunque no parece un buen lugar, para que esté ahí, no nos hemos centrado en la refactorización de código, por lo que lo hemos hecho siguiendo el hilo de los anteriores desarrolladores. Esta llamada a la función se hará desde el archivo .js (public\js\zone\zoneEdit.js) en el que llegará un número que indicará el número de relaciones que tiene la escena con el elemento que estamos comprobando. La lógica será la siguiente: si el número es 0, siginifica que no hay ninguna coincidencia y a su vez implica que la escena no está asociada a ningún elemento, por ello podemos borrar la escena. Si el número no es 0, la escena está asociada a algún elemento por lo que se cancela el borrado de la escena.
 
 
-
+> **Nota importante:** El lugar donde se encuentra declarada la función que realizará la consulta Ajax a la base de datos es, en la vista (resources\views\backend\zone\edit.blade.php). Como hemos mencianado se podría poner en otro sitio mejor pero de momento se ha puesto en la vista, ya tu decides si refactorizas el código o sigues avanzando.
 
 
 
