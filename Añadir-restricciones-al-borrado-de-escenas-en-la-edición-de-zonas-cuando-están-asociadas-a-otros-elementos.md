@@ -31,7 +31,9 @@ Sigue los siguientes pasos:
 
 > **Nota importante:** El lugar donde se encuentra declarada la función que realizará la consulta Ajax a la base de datos es, en la vista (resources\views\backend\zone\edit.blade.php). Como hemos mencianado antes, se podría poner en otro sitio mejor pero de momento se ha puesto en la vista, ya tu decides si refactorizas el código o sigues avanzando.
 
+***
 
+> En este caso, hicimos un commit compacto, añadiendo la restricción de escenas asociadas a puntos destacados. Te dejamos por aquí en enlace: [Restricción añadida: No se puede borrar una escena que esté asociada a un punto destacado](https://github.com/avozme/celia-tour/commit/db05e16d9b26f6e65948f5d6933517db8955fb3a)
 
-
+> Esperamos que te sirva :)
 
