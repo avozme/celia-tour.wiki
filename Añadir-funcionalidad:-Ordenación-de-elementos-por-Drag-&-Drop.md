@@ -17,7 +17,7 @@ Pasos para implementar la funcionalidad de ordenación de elementos por Drag & D
 
 4. Hay que obtener los ids de los elementos por JavaScript (puedes usar jQuery). Deber de estar puros (1,8,2), solo el número y la coma.
 
-> Los ids de los elementos se guardan el atributo id de HTML de cada elemento.
+> Los ids de los elementos se guardan en el atributo id de HTML de cada elemento.
 
 5. Para guardar estos ids, lo haremos en un formulario oculto con un input de texto, también oculto.
 6. Estos ids se envían por Ajax a la BD.
