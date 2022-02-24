@@ -33,7 +33,7 @@ Sigue los siguientes pasos:
 
 ***
 
-> En este caso, hicimos un commit compacto, añadiendo la restricción de escenas asociadas a puntos destacados. Te dejamos por aquí en enlace: [Restricción añadida: No se puede borrar una escena que esté asociada a un punto destacado](https://github.com/avozme/celia-tour/commit/db05e16d9b26f6e65948f5d6933517db8955fb3a)
+> En este caso, hicimos un commit compacto, añadiendo la restricción de escenas asociadas a puntos destacados. Te dejamos por aquí el enlace: [Restricción añadida: No se puede borrar una escena que esté asociada a un punto destacado](https://github.com/avozme/celia-tour/commit/db05e16d9b26f6e65948f5d6933517db8955fb3a)
 
 > Esperamos que te sirva :)
 
