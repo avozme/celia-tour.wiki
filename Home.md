@@ -9,8 +9,8 @@ Si estas buscando la documentación de usuario, se encuentra disponible en el si
 
 Instalación de un entorno para correr Laravel en local:
 > Hemos creado una guía para la instalación de Laravel en local (incluida la instalación del celia-tour en uno de los entornos que explicamos)
-* [Enlace a la guía general](https://chill-aragon-c03.notion.site/Laravel-4f421df0b7484edfa702dd3f08493767)
-* [Enlace de la guía para instalar el celia-tour en local](https://chill-aragon-c03.notion.site/Instalaci-n-de-un-proyecto-existente-de-Laravel-55eff19264eb402ab83fd0c38fe5716d)
+* [Enlace a la guía general](https://juanmatorresdev.notion.site/Laravel-4f421df0b7484edfa702dd3f08493767)
+* [Enlace de la guía para instalar el celia-tour en local](https://juanmatorresdev.notion.site/Instalaci-n-de-un-proyecto-existente-de-Laravel-55eff19264eb402ab83fd0c38fe5716d)
 
 
 
