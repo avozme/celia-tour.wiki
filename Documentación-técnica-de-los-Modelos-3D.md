@@ -59,7 +59,7 @@ Al llamar al método load, se debe especificar **la ubicación de nuestro modelo
 
 > Seguimos en la ruta: resources/views/frontend
 
-En nuestro caso las imágenes, audios y el resto de recursos que se pueden añadir en los hotspots se guardan en la ruta:
+Las imágenes, audios y el resto de recursos que se pueden añadir en los hotspots se guardan en la ruta:
 
 >  /img/resources/
 
