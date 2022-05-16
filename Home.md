@@ -18,3 +18,4 @@ Instalación de un entorno para correr Laravel en local:
 Implementación de funciones ya añadidas a la aplicación:
 * [Ordenación de elementos por Drag & Drop](https://github.com/avozme/celia-tour/wiki/A%C3%B1adir-funcionalidad:-Ordenaci%C3%B3n-de-elementos-por-Drag-&-Drop)
 * [Añadir restricciones al borrado de escenas](https://github.com/avozme/celia-tour/wiki/A%C3%B1adir-restricciones-al-borrado-de-escenas-en-la-edici%C3%B3n-de-zonas-cuando-est%C3%A1n-asociadas-a-otros-elementos)
+* [Documentación técnica Modelos 3D](https://github.com/avozme/celia-tour/wiki/Documentaci%C3%B3n-t%C3%A9cnica-de-los-Modelos-3D)
