@@ -48,3 +48,23 @@ El código está documentado y estructurado para que se sepa qué hace cada part
 
 <a name="item3"></a>
 ## 3. Método load (cargando nuestro Modelo 3D)
+
+Sin embargo, hay dos partes que tenemos que tener en cuenta. Por un lado, dónde se carga el modelo 3D. **Three.js cuenta con un método (load) que se encuentra en el archivo GLTFLoader.** A la hora de trabajar con modelos 3D existen muchos formatos en los que se puede guardar nuestro modelo y por eso Three.js nos permite cargar nuestros modelos 3D en distintos formatos como FBX, OBJ, BLEND, GCODE… 
+
+Aunque FBX es uno de los más usados, debido a que pertenece a Facebook y se usa muchísimo en sus Oculus, en nuestro caso los modelos 3D se cargan en el formato GLB/GLTF ya que es el formato estándar que, además, se usa en la mayoría de ejemplos de la librería de three.js. 
+
+Al llamar al método load, se debe especificar **la ubicación de nuestro modelo 3D**, y el tipo de formato de dicho modelo (glb en nuestro caso). Al cargar el modelo, podemos definir su escala y rotación:
+
+![image](https://user-images.githubusercontent.com/94532650/168586584-fbdc3c98-54a7-4123-9951-b5bafae7becf.png)
+
+> Seguimos en la ruta: resources/views/frontend
+
+En nuestro caso las imágenes, audios y el resto de recursos que se pueden añadir en los hotspots se guardan en la ruta:
+
+>  /img/resources/
+
+Para encontrar el modelo en cuestión simplemente tenemos que añadirle el nombre del archivo (en el próximo punto veremos cómo se obtiene el nombre). 
+
+Antes vamos a detenernos en la parte final de nuestro script. Tenemos un método llamado _animate_. Esta función es de suma importancia puesto que si no la llamamos **el modelo no se mostrará.** _Animate_ permite cargar **la composición de la escena, la cámara e incluso las animaciones del modelo** (nuestro script no contempla que los modelos que vamos a usar tengan animaciones, si las tuviese estas no se mostrarían).
+
+![image](https://user-images.githubusercontent.com/94532650/168587721-011b400e-6725-477a-978a-7cc120927c76.png)
