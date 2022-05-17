@@ -2,8 +2,8 @@
 1. [Three.js](#item1)
 2. [Script donde implementamos nuestro visor (model3d.blade.php)](#item2)
 3. [Método load (cargando nuestro Modelo 3D)](#item3)
-4. Obtener el Modelo 3D desde la base de datos por su id
-5. Rutas en _web.php_
+4. [Obtener el Modelo 3D desde la base de datos por su id](#item4)
+5. [Rutas en _web.php_](#item5)
 6. Backend
 
 <a name="item1"></a>
@@ -68,3 +68,19 @@ Para encontrar el modelo en cuestión simplemente tenemos que añadirle el nombr
 Antes vamos a detenernos en la parte final de nuestro script. Tenemos un método llamado _animate_. Esta función es de suma importancia puesto que si no la llamamos **el modelo no se mostrará.** _Animate_ permite cargar **la composición de la escena, la cámara e incluso las animaciones del modelo** (nuestro script no contempla que los modelos que vamos a usar tengan animaciones, si las tuviese estas no se mostrarían).
 
 ![image](https://user-images.githubusercontent.com/94532650/168587721-011b400e-6725-477a-978a-7cc120927c76.png)
+
+<a name="item4"></a>
+## 4. Obtener el Modelo 3D desde la base de datos por su id
+
+Para mostrar el nombre de nuestro modelo 3D debemos comprobar, en nuestra base de datos, qué modelo está asignado al hotspot en cuestión. Recordemos que nuestra aplicación funciona por recursos y hotspot. En primer lugar, debemos cargar un recurso a nuestra aplicación (una imagen, un modelo 3D, un audio…) después, en una de las escenas de nuestro tour virtual, añadimos un hotspot (un punto donde se puede interactuar y mostrar x recurso subido previamente al tour).
+
+Por tanto, si un hotspot está vinculado a un recurso debemos de rescatar de la base de datos qué contenido es el asignado al hotspot en cuestión. Para ello hemos creado un script en public/js/frontend/model3d.js donde hemos creado un método llamado **getNameModel3D**. En él le mandamos el id del modelo asignado al hotspot y, a través de Ajax, rescata el nombre del modelo.
+
+![image](https://user-images.githubusercontent.com/94532650/168758550-18e1ab8d-1688-4cc5-95c7-57b585a567b7.png)
+
+Una vez recuperado el modelo, en este script se implementa también qué sucede al pulsar sobre el hotspot de tipo Modelo 3D: al hacer click, se despliega una pestaña nueva en el navegador donde se abre el visor con el modelo 3D asignado. Al abrir la nueva pestaña, le lanzamos también el nombre del archivo que después se recoge en model3d.blade.php (que hemos comentado anteriormente, ubicado en _resources/views/frontend_) en el método load:
+
+![image](https://user-images.githubusercontent.com/94532650/168759019-bd81136d-a438-4e5e-9d46-5fa75a472eb8.png)
+
+<a name="item5"></a>
+## 5. Rutas en web.php
